@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:15:21",
+ "updated": "2026-11-30T16:17:30",
  "jobs": [
   {
    "id": "31552681",
@@ -850,6 +850,22 @@
    "summary": null
   },
   {
+   "id": "31795415",
+   "headline": "Entry level: Developer",
+   "employer": "Ericsson AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-11",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31795415",
+   "published": "2026-11-30",
+   "score": 4,
+   "reason": "Entry level-utvecklare (Erlang) på Ericsson med intresse för data analytics/AI/ML som plus; passar nyutexaminerade men är en utvecklarroll. Start ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
    "id": "31742195",
    "headline": "Compensation & Analytics Specialist till Stena Recycling, Göteborg",
    "employer": "Jerrie AB",
@@ -962,6 +978,22 @@
    "summary": "**Rollen:** Senior Associate inom Audit Analytics & Data Insights på EY: analyser av stora datamängder i revisionsuppdrag, återanvändbara arbetsflöden, dashboards i Power BI.\n**Krav:** Ca 2-4 års erfarenhet inom audit/data analytics eller BI; revisionsförståelse; starka SQL-kunskaper; datavisualisering (helst Power BI).\n**Meriterande:** Alteryx, Databricks, Python, SAP/Oracle, processmining.\n**Bra att veta:** Stockholm, heltid, tills vidare. Start ej angiven. Sista ansökan 2026-12-21."
   },
   {
+   "id": "31796092",
+   "headline": "Junior AI-utvecklare inom automation",
+   "employer": "Friday Väst AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-30",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796092",
+   "published": "2026-11-30",
+   "score": 4,
+   "reason": "Junior AI-/automationsroll i Stockholm (Copilot Studio, Power Automate), nyexaminerade välkomna, men det är inte statistik/dataanalys. Uppdrag 6+ mån, start ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "6 månader eller längre",
+   "summary": null
+  },
+  {
    "id": "31695076",
    "headline": "Seniora dataanalytiker sökes!",
    "employer": "Chas Visual Management AB",
@@ -1004,6 +1036,22 @@
    "published": "2026-11-10",
    "score": 4,
    "reason": "Junior finance analyst i Uppsala för nyexaminerade, men ekonomi/bokslut snarare än statistik och uppdrag via konsultbolag. Starttid anges inte.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31795836",
+   "headline": "Senior BI-utvecklare",
+   "employer": "Länsförsäkringar AB (publ)",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-31",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31795836",
+   "published": "2026-11-30",
+   "score": 4,
+   "reason": "BI-/analysgrupp på Länsförsäkringar (Aktuarie & Analys), Stockholm, men kräver minst 5 års BI-utvecklarerfarenhet och IT-examen; start ej angiven.",
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "Tills vidare",
