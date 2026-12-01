@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:17:30",
+ "updated": "2026-12-01T06:15:38",
  "jobs": [
   {
    "id": "31552681",
@@ -32,22 +32,6 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Teknisk dataanalytiker på Region Uppsalas AI Center: analyserar data, bedömer datakvalitet, gör kontroller reproducerbara och utvecklar plattformskomponenter för datainläsning och omvandling.\n**Krav:** Högskole-/universitetsutbildning i t.ex. statistik, matematik eller dataanalys (eller motsvarande erfarenhet); erfarenhet av att självständigt analysera data och förklara resultat; goda kunskaper i SQL och Python, Git; svenska i tal och skrift.\n**Meriterande:** Dataarbete inom hälso- och sjukvård/offentlig verksamhet, metadata och datakataloger, open source.\n**Bra att veta:** Uppsala, heltid, tillsvidare. Tillträde enligt överenskommelse (starttid ej angiven). Verktyg: Python, SQL, DuckDB, Parquet, Prefect. Sista ansökningsdag 2027-01-15."
-  },
-  {
-   "id": "31702993",
-   "headline": "Analytiker - inriktning lön och villkor",
-   "employer": "SVERIGES KOMMUNER OCH REGIONER",
-   "city": "STOCKHOLM",
-   "scope": "Heltid",
-   "deadline": "2026-11-30",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31702993",
-   "published": "2026-11-09",
-   "score": 7,
-   "reason": "Analytiker på SKR (Stockholm) som analyserar personal- och lönestatistik med SAS/R; akademisk utbildning i statistik efterfrågas och inget erfarenhetskrav nämns. Tillträde enligt överenskommelse (-1).",
-   "start": "Enl. överenskommelse",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Analytiker på SKR:s avdelning för arbetsgivarpolitik. Du analyserar personal- och lönestatistik för över 1,3 miljoner anställda i kommuner och regioner som underlag till kollektivavtalsförhandlingar och stöd till medlemmar.\n**Krav:** Akademisk utbildning inom nationalekonomi, samhällsvetenskap, statistik eller liknande; van Excel-användare; van att hantera stora datamängder; svenska i tal och skrift.\n**Meriterande:** SAS, R eller Python (SAS används idag); erfarenhet från arbetsgivar- eller facklig organisation.\n**Bra att veta:** Stockholm (Slussen), hybrid, heltid, tillsvidare. Tillträde enligt överenskommelse. Sista ansökningsdag 2026-11-30."
   },
   {
    "id": "31751056",
@@ -434,6 +418,22 @@
    "summary": "**Rollen:** Strategisk underrättelseanalytiker vid Centrum mot ekonomisk brottslighet: inhämtar och analyserar data, utvecklar metoder för ostrukturerad data, tar fram kunskapsunderlag och rapporter, samverkar med externa aktörer.\n**Krav:** Akademisk examen (t.ex. statistik, kriminologi, nationalekonomi); flera års erfarenhet av underrättelseanalys inom brottsbekämpning; kvalitativ/kvantitativ analys; mycket goda svenskakunskaper; Office.\n**Meriterande:** Analys av ostrukturerad data, textanalys/automatisering, AI-verktyg.\n**Bra att veta:** Stockholm, tillsvidare med 6 mån provanställning, tillträde enl. överenskommelse, sista ansökningsdag 2026-12-18."
   },
   {
+   "id": "31796818",
+   "headline": "Verksamhetscontroller – Huddinge Kommun",
+   "employer": "Huddinge kommun",
+   "city": "Huddinge",
+   "scope": "Heltid",
+   "deadline": "2026-12-21",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796818",
+   "published": "2026-11-30",
+   "score": 5,
+   "reason": "Verksamhetscontroller inom äldreomsorgen, analys och nyckeltal men controller/verksamhetsstyrning; kräver erfarenhet av kvalificerat analys- och utredningsarbete. Starttid ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Verksamhetscontroller inom äldreomsorgen i Huddinge: leder verksamhetsplanering och uppföljning, tar fram analyser, nyckeltal och beslutsunderlag.\n**Krav:** Akademisk examen inom ekonomi/samhällsvetenskap eller likvärdigt, erfarenhet av kvalificerat analys- och utredningsarbete, god förmåga att analysera och visualisera data, vana vid AI-verktyg.\n**Bra att veta:** Huddinge, tills vidare. Starttid ej angiven. Sista ansökan 2026-12-21."
+  },
+  {
    "id": "31773322",
    "headline": "Lead Data Analyst",
    "employer": "H & M Hennes & Mauritz GBC AB",
@@ -514,6 +514,22 @@
    "summary": "**Rollen:** Machine Learning Engineer hos konsultbolaget Valcon (via Kraftsam); träna och utvärdera ML-modeller i Python, bygga ML-pipelines, MLOps och generativ AI (RAG) i Azure.\n**Krav:** Minst 3 års erfarenhet av ML, Python/ML-bibliotek, produktionssättning, statistik och modellvalidering, CI/CD, molntjänster (gärna Azure), svenska och engelska.\n**Bra att veta:** Stockholm, heltid, 6 månaders provanställning, tillträde enligt överenskommelse. Sista ansökningsdag 2026-12-31."
   },
   {
+   "id": "31797132",
+   "headline": "ANALYTIKER TILL TERRORISMSEKTIONEN VID MUST",
+   "employer": "Försvarsmakten",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-11",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31797132",
+   "published": "2026-12-01",
+   "score": 5,
+   "reason": "Underrättelseanalytiker vid MUST i Stockholm, akademisk examen räcker men rollen är inte statistik/dataanalys och är på plats. Tillträde enligt överenskommelse, inget erfarenhetskrav angivet.",
+   "start": "Enl. överenskommelse",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Underrättelseanalytiker vid Must Terrorismsektion: bearbetning, analys och bedömning av underrättelser om terrorhot, rapportering till beslutsfattare.\n**Krav:** Relevant akademisk examen (eller officersexamen), god förmåga att förklara komplexa skeenden, mycket god svenska och engelska.\n**Meriterande:** Erfarenhet av underrättelse/säkerhet, arbete i databaser och mönsteranalys, ytterligare språk.\n**Bra att veta:** Stockholm, på plats. Tillsvidare med 6 mån provanställning. Tillträde enl. överenskommelse. Sista ansökan 2027-01-11."
+  },
+  {
    "id": "31686435",
    "headline": "Data & AI Engineer to a Fast-Growing Scandinavian Brand!",
    "employer": "Academic Work Sweden AB",
@@ -591,38 +607,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31599524",
-   "headline": "AI Engineer inom Integration och Utveckling till tekniskt bolag",
-   "employer": "Friday Väst AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-11-30",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31599524",
-   "published": "2026-10-15",
-   "score": 4,
-   "reason": "AI Engineer-konsultroll (integration/utveckling), mest utveckling; ML endast meriterande. Start 'enligt överenskommelse'.",
-   "start": "Enl. överenskommelse",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": null
-  },
-  {
-   "id": "31721810",
-   "headline": "Data Engineer / BI Consultant till Claesson & Partners",
-   "employer": "Friday Väst AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-11-30",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31721810",
-   "published": "2026-11-12",
-   "score": 4,
-   "reason": "Data Engineer/BI-konsult som kräver minst några års erfarenhet; datamodellering och Power BI, men tung ingenjörsdel. Start ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
    "summary": null
   },
   {
@@ -1068,6 +1052,22 @@
    "published": "2026-11-26",
    "score": 4,
    "reason": "Junior Data Engineer i Stockholm, men kräver 'ett par års' erfarenhet av data engineering och är mer ingenjörs- än analysroll (SQL/Python, Fabric). Start ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31780513",
+   "headline": "Analytics Engineer in-house",
+   "employer": "Netlight Consulting AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-02-28",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31780513",
+   "published": "2026-12-01",
+   "score": 4,
+   "reason": "Analytics engineer (dbt/Snowflake) i Stockholm, kräver 2+ års erfarenhet så betyget begränsas; statistikexamen godtas. Starttid ej angiven.",
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "Tills vidare",
