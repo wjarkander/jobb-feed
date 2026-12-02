@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:15:57",
+ "updated": "2026-12-02T16:16:33",
  "jobs": [
   {
    "id": "31552681",
@@ -48,6 +48,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Kvantitativ analytiker i Nordeas Model Monitoring and Performance: följer upp prestanda i IRB/IFRS9-modeller (PD, LGD, EAD) och rapporterar till modellutvecklare och ledning.\n**Krav:** Master i kvantitativt ämne (t.ex. matematik, ekonometri, data science), Python och SQL, god kvantitativ förmåga, engelska.\n**Meriterande:** Kunskap om kreditrisk, IRB/IFRS9, Snowflake/SAS.\n**Bra att veta:** Fast tjänst, Stockholm (eller Helsingfors), hybrid. Start ej angiven. Sista ansökningsdag 2026-12-03."
+  },
+  {
+   "id": "31804511",
+   "headline": "Analytiker till Protector Försäkring",
+   "employer": "MultiMind Holding AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-01",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31804511",
+   "published": "2026-12-02",
+   "score": 7,
+   "reason": "Analytiker med prissättning, prognoser och modellering i R/Python/SQL, Stockholm, inget erfarenhetskrav angivet. Civilingenjör önskas (ej krav) och starttid anges inte (-1).",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Analytiker i försäkringsbolagets analysavdelning: prissättning/underwriting, lönsamhetsanalys, modeller, prognoser och stora datamängder.\n**Krav:** Stark analytisk/matematisk förmåga, gärna civilingenjör eller tung matematik; SQL, R, Python eller liknande, Excel; svenska och engelska.\n**Meriterande:** Nordiska/europeiska språk, erfarenhet av data science eller försäkring.\n**Bra att veta:** Centrala Stockholm, heltid, tillsvidare. Start ej angiven. Sista ansökan 2027-01-01."
   },
   {
    "id": "31622304",
@@ -336,6 +352,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** AI/ML-utvecklare i ett team av testchefer för Network RAN; bygger proof-of-concepts som gör testhantering effektivare med AI.\n**Krav:** Högskoleutbildning inom datavetenskap/AI/data science eller motsvarande, ML-grunder, bevisad erfarenhet av AI/ML-lösningar, programmering i Python, C++ eller Java.\n**Meriterande:** AI/ML för mjukvarutest, kunskap om Ericssons RAN-produkter.\n**Bra att veta:** Stockholm, heltid, tillsvidare, start ej angiven, sista ansökningsdag 2026-12-12."
+  },
+  {
+   "id": "31804296",
+   "headline": "Forecast Specialist Sr. Professional - Sweden & Finland",
+   "employer": "Arla Foods AB",
+   "city": "Solna",
+   "scope": "Heltid",
+   "deadline": "2026-12-13",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31804296",
+   "published": "2026-12-02",
+   "score": 5,
+   "reason": "Prognosroll med statistisk modellering men Sr. Professional som kräver tidigare erfarenhet av demand planning/forecasting; starttid anges inte och utbildningskrav saknas.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Forecast Specialist (Sr. Professional) som optimerar efterfrågeprognoser med statistisk modellering, BI och AI för Sverige och Finland.\n**Krav:** Erfarenhet av demand/supply chain planning eller forecasting, statistiska modeller och planeringssystem; starka analytiska och kommunikativa färdigheter.\n**Bra att veta:** Solna, heltid, tillsvidare, resor till Finland ca 2 dagar/mån. Start ej angiven. Sista ansökan 2026-12-13."
   },
   {
    "id": "31798904",
@@ -992,6 +1024,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": null
+  },
+  {
+   "id": "31807585",
+   "headline": "Junior ESG controller at Postnord, Stockholm",
+   "employer": "TNG Group AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-01",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31807585",
+   "published": "2026-12-02",
+   "score": 4,
+   "reason": "Junior ESG-controller, nyexaminerade välkomna, men rollen är controlling/hållbarhetsrapportering snarare än statistik; starttid anges inte.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Junior ESG-controller på PostNord: sammanställer hållbarhetsdata, kvalitetskontrollerar och tar fram kund- och regelrapporter.\n**Krav:** Relevant akademisk examen (t.ex. ekonomi, finans, teknik, hållbarhet), goda Excel-kunskaper, numerisk förmåga, engelska.\n**Meriterande:** Erfarenhet av controlling/dataanalys, hållbarhetsrapportering, Databricks, svenska.\n**Bra att veta:** Stockholm, heltid, tillsvidare, hybrid; nyexaminerade välkomna. Start ej angiven. Sista ansökan 2027-01-01."
   },
   {
    "id": "31784256",
