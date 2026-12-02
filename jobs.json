@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:18:12",
+ "updated": "2026-12-02T06:15:57",
  "jobs": [
   {
    "id": "31552681",
@@ -288,38 +288,6 @@
    "extent": "100%",
    "duration": "6 månader eller längre",
    "summary": "**Rollen:** Data & AI Engineer hos ett Stockholmsbaserat skönhetsvarumärke; bygger datamodeller (Dataform/BigQuery), pipelines och AI-tjänster (MCP-servrar) som stöd för analys.\n**Krav:** Tidig karriär eller några års erfarenhet, bra SQL, Python eller TypeScript, rena och testade kodlösningar, Google Cloud.\n**Bra att veta:** Stockholm, heltid, konsultuppdrag via Academic Work (6+ månader), starttid ej angiven, ingen tydlig sista ansökningsdag."
-  },
-  {
-   "id": "31719699",
-   "headline": "Ekonom/statistiker med inriktning mot finansmarknad till SCB ",
-   "employer": "Statistiska Centralbyrån",
-   "city": "Solna",
-   "scope": "Heltid",
-   "deadline": "2026-12-01",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31719699",
-   "published": "2026-11-12",
-   "score": 5,
-   "reason": "Statistikproduktion på SCB med R/Python/SQL, utbildning i statistik uppfyller kravet, men kräver 2 års relevant arbetslivserfarenhet (William har ca 6 mån). Start ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Medverka i framställningen av värdepappersstatistik (VINN, SVDB) och förvalta mikrodatabaser hos SCB; datahantering, kvalitetssäkring och viss analys.\n**Krav:** 90 hp i nationalekonomi, företagsekonomi, statistik eller motsvarande; minst 2 års relevant arbetslivserfarenhet (finansmarknad eller statistikproduktion/analys av stora datamängder); programmering eller visualisering; svenska och engelska.\n**Meriterande:** R, Python eller SQL, master i statistik, agila metoder.\n**Bra att veta:** Solna, heltid, tillsvidare. Start ej angiven. Sista ansökan 2026-12-01."
-  },
-  {
-   "id": "31750817",
-   "headline": "Data Scientist/AI Engineer to Swedbank´s Group AI Accelerator",
-   "employer": "Swedbank AB",
-   "city": "Sundbyberg",
-   "scope": "Heltid",
-   "deadline": "2026-12-01",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31750817",
-   "published": "2026-11-19",
-   "score": 5,
-   "reason": "Data Scientist/AI Engineer på Swedbank med fokus på generativ AI (RAG, LLM) i Python; kräver 'practicing data scientist' och är mindre statistikinriktad. Tidsbegränsad tjänst till årsskiftet 2027/28, starttid ej angiven (-1). Kandidat/master i DS räcker.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "6 månader eller längre",
-   "summary": "**Rollen:** Data scientist/AI engineer i Swedbanks Group AI Accelerator: utveckla generativ AI (LLM, vektordatabaser, dokumentintelligens) och utvärderingsmetodik.\n**Krav:** Praktiserande data scientist, Python, erfarenhet av RAG; kandidat eller högre inom CS/Data Science/AI eller motsvarande erfarenhet.\n**Meriterande:** Azure Foundry/OpenAI, agentiska ramverk, Docker, CI/CD.\n**Bra att veta:** Sundbyberg/Stockholm (Umeå), hybrid. Tidsbegränsad till årsskiftet 2027/28. Start ej angiven. Sista ansökningsdag 2026-12-01."
   },
   {
    "id": "31740242",
@@ -623,54 +591,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31718160",
-   "headline": "Dataengineer - Livscykelhantering och datakvalitet",
-   "employer": "Socialstyrelsen",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-01",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31718160",
-   "published": "2026-11-11",
-   "score": 4,
-   "reason": "Dataengineer (SAS/SQL, ETL) på Socialstyrelsen; mer datakvalitet/utveckling än statistik, kräver ETL-erfarenhet. Start ej angiven, ingen distans.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": null
-  },
-  {
-   "id": "31739715",
-   "headline": "Digital & Management Talent Program 2027",
-   "employer": "Combitech Aktiebolag",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-01",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31739715",
-   "published": "2026-11-17",
-   "score": 4,
-   "reason": "Traineeprogram för junior managementkonsult (Stockholm), men strategi/organisation utan tydlig dataanalys (tak 5); start ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": null
-  },
-  {
-   "id": "31759847",
-   "headline": "Junior Baseband Software Developer",
-   "employer": "Ericsson AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-01",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31759847",
-   "published": "2026-11-20",
-   "score": 4,
-   "reason": "Junior mjukvaruutvecklare (C/C++) för nyexaminerade, men ren utvecklartjänst utanför statistikprofilen; starttid ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
    "summary": null
   },
   {
