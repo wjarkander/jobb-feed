@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:16:33",
+ "updated": "2026-12-03T06:15:59",
  "jobs": [
   {
    "id": "31552681",
@@ -482,6 +482,22 @@
    "summary": "**Rollen:** Senior Data Scientist i H&M:s Markdown Retail-team; bygger och driftsätter ML-modeller som styr prissänkningar i produktion på GCP (Vertex AI).\n**Krav:** Kandidat/master i statistik, teknik eller datavetenskap, stark kunskap om statistik och ML, erfarenhet av att bygga och driftsätta AI-applikationer, Python (LightGBM, scikit-learn), MLOps/CI/CD, SQL/DBT.\n**Bra att veta:** Stockholm, heltid, tillsvidare, start ej angiven. Seniorroll. Sista ansökningsdag 2026-12-24."
   },
   {
+   "id": "31808187",
+   "headline": "Doktorand (licentiat) inom sammansatta klimatrisker och klimatanpassning",
+   "employer": "Kungliga Tekniska Högskolan",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-24",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31808187",
+   "published": "2026-12-03",
+   "score": 5,
+   "reason": "Licentiatdoktorand (2 år) på KTH om klimatrisker och hälsa med AI, statistik och Python/R som meriterande; kräver avancerad examen (William tar examen juni 2027). Forskarutbildning, inte ett vanligt heltidsjobb; start ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "6 månader eller längre",
+   "summary": "**Rollen:** Licentiatdoktorand på KTH som använder AI och stora datamängder om översvämningar, värmeböljor och torka för att bedöma hälsobörda och klimatanpassning.\n**Krav:** Examen på avancerad nivå, 60 hp inom miljöteknik eller relevant ämne, engelska B/6.\n**Meriterande:** Python/R, statistik, maskininlärning, tidsserier/GIS, klimat- och hälsoforskning.\n**Bra att veta:** Stockholm, licentiat (ca 2 års anställning), start ej angiven, sista ansökan 2026-12-24."
+  },
+  {
    "id": "31665366",
    "headline": "SENIOR AI ENGINEER, PERSONALIZATION",
    "employer": "Q Innovations Sweden AB",
@@ -623,22 +639,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31749725",
-   "headline": "Nyfiken forskare/analytiker inom framväxande teknik",
-   "employer": "Totalförsvarets Forskningsinstitut, Foi",
-   "city": "Kista",
-   "scope": "Heltid",
-   "deadline": "2026-12-02",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31749725",
-   "published": "2026-11-19",
-   "score": 4,
-   "reason": "Forskar-/analytikerroll på FOI i Kista, men kräver minst 3 års erfarenhet av analys/forskning och är samhällsvetenskaplig/policyinriktad snarare än statistik; start ej angiven (tills vidare).",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
    "summary": null
   },
   {
@@ -1040,6 +1040,38 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Junior ESG-controller på PostNord: sammanställer hållbarhetsdata, kvalitetskontrollerar och tar fram kund- och regelrapporter.\n**Krav:** Relevant akademisk examen (t.ex. ekonomi, finans, teknik, hållbarhet), goda Excel-kunskaper, numerisk förmåga, engelska.\n**Meriterande:** Erfarenhet av controlling/dataanalys, hållbarhetsrapportering, Databricks, svenska.\n**Bra att veta:** Stockholm, heltid, tillsvidare, hybrid; nyexaminerade välkomna. Start ej angiven. Sista ansökan 2027-01-01."
+  },
+  {
+   "id": "31808183",
+   "headline": "Doktorand inom maskininlärning för cancergenomik",
+   "employer": "Kungliga Tekniska Högskolan",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-07",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31808183",
+   "published": "2026-12-03",
+   "score": 4,
+   "reason": "Doktorand i ML för cancergenomik (grafnätverk) vid KTH; forskarbana snarare än jobb, kräver examen på avancerad nivå. Start ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "6 månader eller längre",
+   "summary": null
+  },
+  {
+   "id": "31808214",
+   "headline": "Doktorand inom probabilistisk maskininlärning",
+   "employer": "Kungliga Tekniska Högskolan",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-15",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31808214",
+   "published": "2026-12-03",
+   "score": 4,
+   "reason": "WASP-doktorand i probabilistisk ML (bayesianskt); kräver stark ML-/matematikbakgrund och forskarambition, publicering vid toppkonferenser. Start ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "6 månader eller längre",
+   "summary": null
   },
   {
    "id": "31784256",
