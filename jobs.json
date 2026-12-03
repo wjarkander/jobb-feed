@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:15:59",
+ "updated": "2026-12-03T16:16:23",
  "jobs": [
   {
    "id": "31552681",
@@ -80,6 +80,22 @@
    "extent": "100%",
    "duration": "6 månader eller längre",
    "summary": "**Rollen:** Scientist i Olinks R&D-team (Platform Solutions). Du analyserar stora datamängder, skriver och anpassar kod i R, skapar visualiseringar, automatiserar arbetsflöden och samarbetar med laboratoriekollegor.\n**Krav:** Starkt intresse och kompetens i R och dataanalys, gärna SQL. Laboratorieerfarenhet är värdefullt men inte huvudsaken.\n**Bra att veta:** Uppsala, team om fem. Konsultuppdrag via Academic Work. Annonsen ligger ute till 18 april 2027."
+  },
+  {
+   "id": "teamtailor:skandia.teamtailor.com:504b42db-412d-424f-a798-299768b75738",
+   "headline": "Aktuarie",
+   "employer": "Skandia",
+   "city": "Stockholm",
+   "scope": null,
+   "deadline": "",
+   "url": "https://karriar.skandia.se/jobs/8801936-aktuarie",
+   "published": "2026-11-26",
+   "score": 6,
+   "reason": "Aktuarie i Stockholm; matematisk/statistisk utbildning efterfrågas och aktuarieprogrammet är ett alternativ till tidigare erfarenhet. Arbetslivserfarenhet önskas (\"gärna\"); starttid ej angiven.",
+   "start": "Ej angiven",
+   "extent": null,
+   "duration": null,
+   "summary": "**Rollen:** Aktuarie (Skandikon/Skandia) som gör bokslutsberäkningar och analyser för försäkringsbolag, kommuner och regioner samt bidrar till utveckling av system och modeller.\n**Krav:** Akademisk utbildning med matematisk/statistisk inriktning (eller civilingenjör med matematik), gärna arbetslivserfarenhet; aktuarieprogrammet räcker om du inte arbetat som aktuarie; obehindrad svenska.\n**Meriterande:** Livförsäkring, förmånsbestämd pension, SQL, Excel.\n**Bra att veta:** Stockholm; startdatum och sista ansökningsdag anges inte."
   },
   {
    "id": "31708664",
@@ -432,6 +448,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Strategisk underrättelseanalytiker vid Centrum mot ekonomisk brottslighet: inhämtar och analyserar data, utvecklar metoder för ostrukturerad data, tar fram kunskapsunderlag och rapporter, samverkar med externa aktörer.\n**Krav:** Akademisk examen (t.ex. statistik, kriminologi, nationalekonomi); flera års erfarenhet av underrättelseanalys inom brottsbekämpning; kvalitativ/kvantitativ analys; mycket goda svenskakunskaper; Office.\n**Meriterande:** Analys av ostrukturerad data, textanalys/automatisering, AI-verktyg.\n**Bra att veta:** Stockholm, tillsvidare med 6 mån provanställning, tillträde enl. överenskommelse, sista ansökningsdag 2026-12-18."
+  },
+  {
+   "id": "31809433",
+   "headline": "Data Scientist",
+   "employer": "Lidl Sverige Kommanditbolag",
+   "city": "Järfälla",
+   "scope": "Heltid",
+   "deadline": "2026-12-20",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31809433",
+   "published": "2026-12-03",
+   "score": 5,
+   "reason": "Data scientist (ML, Python, SQL) på Lidl i Järfälla som passar utbildningen, men kräver master plus \"några års erfarenhet\" i liknande roll; starttid ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Data scientist hos Lidl som driver projekt från behovsanalys och modellering till produktion och visualisering (tidsserie-, geo- och textdata) på GCP, BigQuery, Databricks och MLflow.\n**Krav:** Master i data science, ML, statistik, matematik eller liknande; några års erfarenhet i liknande roll; Python (Pandas, scikit-learn) och SQL; mycket god engelska.\n**Meriterande:** Svenska (läsförståelse).\n**Bra att veta:** Järfälla, heltid, tillsvidare, hybridarbete möjligt; start ej angiven; sista ansökningsdag 2026-12-20."
   },
   {
    "id": "31796818",
@@ -1042,6 +1074,22 @@
    "summary": "**Rollen:** Junior ESG-controller på PostNord: sammanställer hållbarhetsdata, kvalitetskontrollerar och tar fram kund- och regelrapporter.\n**Krav:** Relevant akademisk examen (t.ex. ekonomi, finans, teknik, hållbarhet), goda Excel-kunskaper, numerisk förmåga, engelska.\n**Meriterande:** Erfarenhet av controlling/dataanalys, hållbarhetsrapportering, Databricks, svenska.\n**Bra att veta:** Stockholm, heltid, tillsvidare, hybrid; nyexaminerade välkomna. Start ej angiven. Sista ansökan 2027-01-01."
   },
   {
+   "id": "31811764",
+   "headline": "Test & Learn Specialist with expertise in Statistics, Data Science",
+   "employer": "H & M Hennes & Mauritz GBC AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-02",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31811764",
+   "published": "2026-12-03",
+   "score": 4,
+   "reason": "Mycket statistisk/kausal inferens-roll som passar kompetensen, men \"senior\" med flera års erfarenhet krävs; starttid ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
    "id": "31808183",
    "headline": "Doktorand inom maskininlärning för cancergenomik",
    "employer": "Kungliga Tekniska Högskolan",
@@ -1327,6 +1375,22 @@
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "6 månader eller längre",
+   "summary": null
+  },
+  {
+   "id": "31811588",
+   "headline": "Operations Controller",
+   "employer": "Carla AB",
+   "city": "Kungsängen",
+   "scope": "Heltid",
+   "deadline": "2027-06-01",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31811588",
+   "published": "2026-12-03",
+   "score": 4,
+   "reason": "Operations Controller i Kungsängen med prognoser och uppföljning; kräver ekonomutbildning och minst 2 års sifferintensivt arbete (han har ca 6 månader), controllerroll utan tydlig statistik. Starttid ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
    "summary": null
   }
  ]
