@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:16:23",
+ "updated": "2026-12-04T06:15:07",
  "jobs": [
   {
    "id": "31552681",
@@ -32,22 +32,6 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Teknisk dataanalytiker på Region Uppsalas AI Center: analyserar data, bedömer datakvalitet, gör kontroller reproducerbara och utvecklar plattformskomponenter för datainläsning och omvandling.\n**Krav:** Högskole-/universitetsutbildning i t.ex. statistik, matematik eller dataanalys (eller motsvarande erfarenhet); erfarenhet av att självständigt analysera data och förklara resultat; goda kunskaper i SQL och Python, Git; svenska i tal och skrift.\n**Meriterande:** Dataarbete inom hälso- och sjukvård/offentlig verksamhet, metadata och datakataloger, open source.\n**Bra att veta:** Uppsala, heltid, tillsvidare. Tillträde enligt överenskommelse (starttid ej angiven). Verktyg: Python, SQL, DuckDB, Parquet, Prefect. Sista ansökningsdag 2027-01-15."
-  },
-  {
-   "id": "31751056",
-   "headline": "(Senior) Quantitative Analyst, Model Monitoring and Performance",
-   "employer": "Nordea Bank Abp, filial i Sverige",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-03",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31751056",
-   "published": "2026-11-19",
-   "score": 7,
-   "reason": "Kvantitativ analys av IRB/IFRS9-modellers prestanda i Python/SQL; kräver master i kvantitativt ämne (econometrics/data science ingår), inget explicit årskrav. Fast tjänst i Stockholm, starttid anges inte (-1); 'Senior' i rubriken kan innebära visst erfarenhetsglapp.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Kvantitativ analytiker i Nordeas Model Monitoring and Performance: följer upp prestanda i IRB/IFRS9-modeller (PD, LGD, EAD) och rapporterar till modellutvecklare och ledning.\n**Krav:** Master i kvantitativt ämne (t.ex. matematik, ekonometri, data science), Python och SQL, god kvantitativ förmåga, engelska.\n**Meriterande:** Kunskap om kreditrisk, IRB/IFRS9, Snowflake/SAS.\n**Bra att veta:** Fast tjänst, Stockholm (eller Helsingfors), hybrid. Start ej angiven. Sista ansökningsdag 2026-12-03."
   },
   {
    "id": "31804511",
@@ -671,22 +655,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31678125",
-   "headline": "Total Rewards Analyst",
-   "employer": "H & M Hennes & Mauritz GBC AB",
-   "city": "STOCKHOLM",
-   "scope": "Heltid",
-   "deadline": "2026-12-03",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31678125",
-   "published": "2026-11-03",
-   "score": 4,
-   "reason": "Total Rewards Analyst (HR-/lönedata) hos H&M; kandidat i statistik godkänns men kräver minst 2 års erfarenhet av data/analys (tak 5). Starttid anges ej.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
    "summary": null
   },
   {
