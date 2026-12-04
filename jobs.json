@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:15:07",
+ "updated": "2026-12-04T16:15:29",
  "jobs": [
   {
    "id": "31552681",
@@ -642,6 +642,22 @@
    "summary": "**Rollen:** Software engineer inom ML/Computer Vision på Volumental: utveckla 3D-skanning och rekommendationssystem för skor, med empirisk utvärdering på stora dataset.\n**Krav:** Matematisk modellering och programmering, erfarenhet av dataset och metodutvärdering, master i CS/teknisk fysik/EE eller liknande.\n**Meriterande:** Professionell mjukvaruerfarenhet, ML, datorseende, optimering.\n**Bra att veta:** Stockholm, minst 3 dagar/vecka på kontoret, junior och senior välkomna. Start ej angiven. Sista ansökningsdag 2027-05-18."
   },
   {
+   "id": "31817736",
+   "headline": "Data Scientist - Credit",
+   "employer": "Anyfin AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-06-02",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31817736",
+   "published": "2026-12-04",
+   "score": 5,
+   "reason": "Data scientist (kreditmodeller, kausal inferens, experiment) i Stockholm – kärnan passar perfekt, men kräver minst 2 års yrkeserfarenhet (William har ca 6 mån) och kontorsnärvaro. Startdatum anges inte.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Data scientist inom kredit: prediktiva modeller för kreditgivning, experiment och kausal inferens, modeller i produktion.\n**Krav:** Python och SQL, statistiska/ML-modeller i produktion, A/B-test och kausal inferens, minst 2 års yrkeserfarenhet.\n**Bra att veta:** Stockholm, kontorsbaserat, heltid tills vidare, start ej angiven, sista ansökningsdag 2027-06-02."
+  },
+  {
    "id": "lever:spotify:a4651332-6400-40e8-8c22-5491e7a34161",
    "headline": "Analyst, Royalty Operations",
    "employer": "Spotify",
@@ -1071,6 +1087,22 @@
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "6 månader eller längre",
+   "summary": null
+  },
+  {
+   "id": "31817170",
+   "headline": "Datadriven nationalekonom",
+   "employer": "Statskontoret",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-12",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31817170",
+   "published": "2026-12-04",
+   "score": 4,
+   "reason": "Datadriven nationalekonom på Statskontoret; kräver examen med tyngdpunkt i nationalekonomi och några års erfarenhet av nationalräkenskaper – William har statistik, inte nationalekonomi, och ca 6 mån erfarenhet. Tillträde ej angivet.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
    "summary": null
   },
   {
