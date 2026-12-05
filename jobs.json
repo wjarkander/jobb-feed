@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:15:29",
+ "updated": "2026-12-05T06:15:05",
  "jobs": [
   {
    "id": "31552681",
@@ -80,38 +80,6 @@
    "extent": null,
    "duration": null,
    "summary": "**Rollen:** Aktuarie (Skandikon/Skandia) som gör bokslutsberäkningar och analyser för försäkringsbolag, kommuner och regioner samt bidrar till utveckling av system och modeller.\n**Krav:** Akademisk utbildning med matematisk/statistisk inriktning (eller civilingenjör med matematik), gärna arbetslivserfarenhet; aktuarieprogrammet räcker om du inte arbetat som aktuarie; obehindrad svenska.\n**Meriterande:** Livförsäkring, förmånsbestämd pension, SQL, Excel.\n**Bra att veta:** Stockholm; startdatum och sista ansökningsdag anges inte."
-  },
-  {
-   "id": "31708664",
-   "headline": "Varuflödesanalytiker / Supply Chain Analyst",
-   "employer": "ICA Sverige AB",
-   "city": "Västerås",
-   "scope": "Heltid",
-   "deadline": "2026-12-04",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31708664",
-   "published": "2026-11-10",
-   "score": 6,
-   "reason": "Analysroll inom varuflöde/supply chain (RELEX) i Västerås/Solna, akademisk utbildning och inget erfarenhetskrav, men mindre statistik/modellering. Tillträde enligt överenskommelse.",
-   "start": "Enl. överenskommelse",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Varuflödesanalytiker inom ICA Replenishment: genomföra analyser, vidareutveckla systemstödet RELEX och förbättra processer för varuförsörjningen.\n**Krav:** Akademisk utbildning, analytisk och van att strukturera komplexa problem. Inget uttalat erfarenhetskrav.\n**Meriterande:** Supply chain/detaljhandel, replenishmentsystem, särskilt RELEX.\n**Bra att veta:** Västerås eller Solna, heltid, tillsvidare, tillträde enligt överenskommelse. Sista ansökningsdag 2026-12-04."
-  },
-  {
-   "id": "31754368",
-   "headline": "Data Analyst",
-   "employer": "Sandvik Aktiebolag",
-   "city": null,
-   "scope": "Heltid",
-   "deadline": "2026-12-04",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31754368",
-   "published": "2026-11-19",
-   "score": 6,
-   "reason": "Data/produktanalytiker på Sandvik med KPI:er, Power BI och SQL; kräver erfarenhet av dataanalys/produktanalys (ej årskrav angivet) och kan arbetas på distans. Starttid anges inte (-1); mer BI/produktanalys än statistisk modellering.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Data analyst i Sandviks Cloud Product Organization: äger produktanalys, KPI:er och dashboards samt analyserar användarbeteende.\n**Krav:** Erfarenhet av dataanalys/produktanalys eller BI, analytisk förmåga med stora datamängder, Power BI, SQL eftersträvas, tydlig kommunikation.\n**Meriterande:** SaaS-/produktmetrik, experiment och produktledd miljö.\n**Bra att veta:** Heltid, kan arbeta på distans eller från kontor i Sverige. Start ej angiven. Sista ansökningsdag 2026-12-04."
   },
   {
    "id": "31787481",
@@ -674,22 +642,6 @@
    "summary": null
   },
   {
-   "id": "31730003",
-   "headline": "BI Utvecklare till Stockholms stad",
-   "employer": "Stockholms kommun",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-04",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31730003",
-   "published": "2026-11-13",
-   "score": 4,
-   "reason": "BI-utvecklare (Tableau) som kräver flerårig dokumenterad BI-erfarenhet; mer förvaltning och coachning än statistik. Starttid anges inte.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": null
-  },
-  {
    "id": "31698987",
    "headline": "Machine Learning Engineer",
    "employer": "Sellhelp AB",
@@ -876,6 +828,22 @@
    "published": "2026-11-17",
    "score": 4,
    "reason": "Project controls/rapportering (analys, Power BI) i Stockholm, men kräver erfarenhet inom project controls av komplexa projekt och annan inriktning än statistik. Start ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31817966",
+   "headline": "Software Technical Driver | Early Career Program",
+   "employer": "Ericsson AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-18",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31817966",
+   "published": "2026-12-04",
+   "score": 4,
+   "reason": "Early Career Program (MSc ok, nyexaminerade) men rollen är mjukvaruutveckling/teknisk ledning, inte analys; starttid ej angiven.",
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "Tills vidare",
