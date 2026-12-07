@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:14:59",
+ "updated": "2026-12-07T06:14:46",
  "jobs": [
   {
    "id": "31552681",
@@ -639,54 +639,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31698987",
-   "headline": "Machine Learning Engineer",
-   "employer": "Sellhelp AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-06",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31698987",
-   "published": "2026-11-06",
-   "score": 4,
-   "reason": "ML Engineer på Sellpy; kräver minst 2 års ML-erfarenhet och CS-bakgrund, mer ingenjör. Start enl. överenskommelse.",
-   "start": "Enl. överenskommelse",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": null
-  },
-  {
-   "id": "31761312",
-   "headline": "Pricing Systems & Strategy Analyst",
-   "employer": "Atlas Copco Industrial Technique Aktiebolag",
-   "city": "Nacka",
-   "scope": "Heltid",
-   "deadline": "2026-12-06",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31761312",
-   "published": "2026-11-20",
-   "score": 4,
-   "reason": "Pricing/systemanalytiker mot ERP/BI; kräver erfarenhet från liknande roll och är mer systemfokuserad än statistisk; starttid ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": null
-  },
-  {
-   "id": "31763346",
-   "headline": "Strategy Driver | Early Career Program",
-   "employer": "Ericsson AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-06",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31763346",
-   "published": "2026-11-22",
-   "score": 4,
-   "reason": "Early Career Program med fokus på supply chain-strategi, kräver ingenjör/IT/MBA-utbildning och har ingen tydlig statistik/dataanalys; starttid ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
    "summary": null
   },
   {
