@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:14:58",
+ "updated": "2026-12-09T06:15:35",
  "jobs": [
   {
    "id": "31552681",
@@ -256,22 +256,6 @@
    "extent": "100%",
    "duration": "6 månader eller längre",
    "summary": "**Rollen:** Data & AI Engineer hos ett Stockholmsbaserat skönhetsvarumärke; bygger datamodeller (Dataform/BigQuery), pipelines och AI-tjänster (MCP-servrar) som stöd för analys.\n**Krav:** Tidig karriär eller några års erfarenhet, bra SQL, Python eller TypeScript, rena och testade kodlösningar, Google Cloud.\n**Bra att veta:** Stockholm, heltid, konsultuppdrag via Academic Work (6+ månader), starttid ej angiven, ingen tydlig sista ansökningsdag."
-  },
-  {
-   "id": "31740242",
-   "headline": "FI söker erfarna medarbetare inom finansiell riskhantering och regelverk",
-   "employer": "Finansinspektionen",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-08",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31740242",
-   "published": "2026-11-17",
-   "score": 5,
-   "reason": "Kreditriskmodeller hos FI: statistik/matematik som utbildning nämns och kvantitativ analys är meriterande, men kräver flerårig erfarenhet från bank/tillsyn (tak 5). Start ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Granska och bedöma bankernas interna kreditriskmodeller (IRK) hos enheten Kreditriskmodeller; tillståndsprövning, tillsyn och utveckling av tillsynsmetoder.\n**Krav:** Akademisk examen inom t.ex. ekonomi, juridik, matematik eller statistik; flerårig erfarenhet från bank, finanssektor, tillsyn eller granskning; förståelse för kreditrisk och regelverk; svenska och engelska.\n**Meriterande:** Kapitaltäckningsregelverk/IRK, kvantitativ analys, statistik, programmering, modellutveckling eller validering.\n**Bra att veta:** Stockholm, heltid, tillsvidare. Start anges ej. Sista ansökningsdag 2026-12-08."
   },
   {
    "id": "31708850",
