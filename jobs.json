@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:14:54",
+ "updated": "2026-12-10T16:15:37",
  "jobs": [
   {
    "id": "31552681",
@@ -272,6 +272,22 @@
    "extent": "100%",
    "duration": "6 månader eller längre",
    "summary": "**Rollen:** Data & AI Engineer hos ett Stockholmsbaserat skönhetsvarumärke; bygger datamodeller (Dataform/BigQuery), pipelines och AI-tjänster (MCP-servrar) som stöd för analys.\n**Krav:** Tidig karriär eller några års erfarenhet, bra SQL, Python eller TypeScript, rena och testade kodlösningar, Google Cloud.\n**Bra att veta:** Stockholm, heltid, konsultuppdrag via Academic Work (6+ månader), starttid ej angiven, ingen tydlig sista ansökningsdag."
+  },
+  {
+   "id": "31834966",
+   "headline": "Growth Analyst to Cheffelo",
+   "employer": "Digitalenta AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-06-08",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31834966",
+   "published": "2026-12-10",
+   "score": 6,
+   "reason": "Growth Analytics-roll (dashboards i Power BI/Looker, SQL/Python, prediktiva modeller) i Sundbyberg, hybrid, tillsvidare. Mer marknads-/webbanalys (GTM, GA4, Mixpanel) än statistik; kräver erfarenhet av tracking och ETL men anger inga årskrav. Starttid anges inte (-1).",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Analytiker i Cheffelos Growth Analytics-team: tracking (GTM, Segment), dashboards i Power BI/Looker Studio och AI-/prediktiva arbetsflöden i GCP/Azure.\n**Krav:** Analytisk bakgrund, erfarenhet av GTM/Segment, Mixpanel eller GA4, ETL och dashboards, SQL och Python, n8n eller liknande. Inga årskrav angivna.\n**Bra att veta:** Sundbyberg, hybrid, tillsvidare heltid. Start ej angiven. Sista ansökningsdag 2027-06-08."
   },
   {
    "id": "31708850",
