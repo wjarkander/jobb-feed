@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:15:37",
+ "updated": "2026-12-11T06:15:05",
  "jobs": [
   {
    "id": "31552681",
@@ -290,22 +290,6 @@
    "summary": "**Rollen:** Analytiker i Cheffelos Growth Analytics-team: tracking (GTM, Segment), dashboards i Power BI/Looker Studio och AI-/prediktiva arbetsflöden i GCP/Azure.\n**Krav:** Analytisk bakgrund, erfarenhet av GTM/Segment, Mixpanel eller GA4, ETL och dashboards, SQL och Python, n8n eller liknande. Inga årskrav angivna.\n**Bra att veta:** Sundbyberg, hybrid, tillsvidare heltid. Start ej angiven. Sista ansökningsdag 2027-06-08."
   },
   {
-   "id": "31708850",
-   "headline": "Senior Data Scientist",
-   "employer": "H & M Hennes & Mauritz GBC AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-10",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31708850",
-   "published": "2026-11-10",
-   "score": 5,
-   "reason": "Datavetenskap/ML med statistik i kärnan och utbildning i statistik passar, men tjänsten är Senior med produktions-MLOps (Vertex AI, CI/CD) som William saknar erfarenhet av. Starttid anges inte.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Senior Data Scientist i H&M:s Markdown Retail-team: bygga och driva ML-modeller och pipelines i produktion (GCP/Vertex AI) för prissänkningsbeslut.\n**Krav:** Kandidat/master i statistik, teknik, datavetenskap eller liknande, stark statistik och ML, Python (LightGBM, scikit-learn), MLOps/CI/CD, SQL/dbt. Seniorroll med produktionsansvar.\n**Bra att veta:** Stockholm, heltid, tillsvidare. Start ej angiven. Ingen relocation. Sista ansökningsdag 2026-12-10."
-  },
-  {
    "id": "31790300",
    "headline": "AI/ML Developer",
    "employer": "Ericsson AB",
@@ -480,6 +464,38 @@
    "extent": "100%",
    "duration": "6 månader eller längre",
    "summary": "**Rollen:** Licentiatdoktorand på KTH som använder AI och stora datamängder om översvämningar, värmeböljor och torka för att bedöma hälsobörda och klimatanpassning.\n**Krav:** Examen på avancerad nivå, 60 hp inom miljöteknik eller relevant ämne, engelska B/6.\n**Meriterande:** Python/R, statistik, maskininlärning, tidsserier/GIS, klimat- och hälsoforskning.\n**Bra att veta:** Stockholm, licentiat (ca 2 års anställning), start ej angiven, sista ansökan 2026-12-24."
+  },
+  {
+   "id": "31839242",
+   "headline": "Strategic Sourcing Manager",
+   "employer": "Ericsson AB",
+   "city": "Kista",
+   "scope": "Heltid",
+   "deadline": "2026-12-24",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31839242",
+   "published": "2026-12-10",
+   "score": 5,
+   "reason": "Early career-program inom inköp/sourcing, bara delvis dataanalys. Master i närliggande område accepteras, ingen erfarenhet krävs. Starttid anges inte (-1), generellt traineeprogram utan tydlig statistikkärna ger max 5.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Early Career Program (18 mån, tre rotationer) med start som Strategic Sourcing Manager: leverantörsprocesser, förhandling, analys av leverantörs- och marknadsdata.\n**Krav:** Master i supply chain, business, economics, IS, engineering eller liknande; analytisk/datadriven; nyexaminerade eller upp till 5 års erfarenhet.\n**Meriterande:** Power BI eller liknande, erfarenhet av inköp/finans/logistik.\n**Bra att veta:** Kista, heltid, tillsvidare. Start ej angiven. Sista ansökningsdag 2026-12-24."
+  },
+  {
+   "id": "31839244",
+   "headline": "Strategic Sourcing Manager",
+   "employer": "Ericsson AB",
+   "city": "Kista",
+   "scope": "Heltid",
+   "deadline": "2026-12-25",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31839244",
+   "published": "2026-12-11",
+   "score": 5,
+   "reason": "Early career-program inom inköp/sourcing, bara delvis dataanalys. Master i närliggande område accepteras, ingen erfarenhet krävs. Starttid anges inte (-1), generellt traineeprogram utan tydlig statistikkärna ger max 5.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Early Career Program (18 mån, tre rotationer) med start som Strategic Sourcing Manager: leverantörsprocesser, förhandling, analys av leverantörs- och marknadsdata.\n**Krav:** Master i supply chain, business, economics, IS, engineering eller liknande; analytisk/datadriven; nyexaminerade eller upp till 5 års erfarenhet.\n**Meriterande:** Power BI eller liknande, erfarenhet av inköp/finans/logistik.\n**Bra att veta:** Kista, heltid, tillsvidare. Start ej angiven. Sista ansökningsdag 2026-12-25."
   },
   {
    "id": "31665366",
@@ -703,38 +719,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31710080",
-   "headline": "Trainee inom Försvar och M&A – MW Group söker trainees till augusti 2027",
-   "employer": "MW Sverige AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-10",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31710080",
-   "published": "2026-11-10",
-   "score": 4,
-   "reason": "Traineeprogram inom försvar/M&A med start augusti 2027 (bra tid), men kräver master i ekonomi/finans och rollen är värdering/M&A, inte dataanalys.",
-   "start": "Augusti 2027",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": null
-  },
-  {
-   "id": "31833913",
-   "headline": "People Experience | Early Career Program",
-   "employer": "Ericsson AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-10",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31833913",
-   "published": "2026-12-09",
-   "score": 4,
-   "reason": "Early career-program inom HR/People med viss People-data och AI; generellt program utan tydlig statistik (tak 5), HR-inriktat. Start ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "6 månader eller längre",
    "summary": null
   },
   {
