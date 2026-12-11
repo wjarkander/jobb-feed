@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:15:05",
+ "updated": "2026-12-11T16:16:47",
  "jobs": [
   {
    "id": "31552681",
@@ -16,6 +16,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Junior/graduate AI-scientist i Nordeas Forward Deployed AI-team. Du lär dig bygga AI-lösningar från idé till produktion, bakom erfarna kollegor, och sitter nära affärsområdena.\n**Krav:** Ca 3 års erfarenhet eller mindre, nyexaminerad eller sista året. Tekniska grundkunskaper och vilja att lära. Hybrid, Stockholm (även Helsingfors, Köpenhamn, Polen).\n**Bra att veta:** Heltid, tillsvidare. Inte en del av Nordeas graduate-program. Sista ansökningsdag 30 dec 2026."
+  },
+  {
+   "id": "31843580",
+   "headline": "Kvantitativ analytiker – arbeta med dataanalys och prognoser",
+   "employer": "Statskontoret",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-14",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31843580",
+   "published": "2026-12-11",
+   "score": 8,
+   "reason": "Kvantitativ analytiker med prognoser, R/Python och statistik hos Statskontoret i Stockholm; kräver statistik/ekonometri och viss erfarenhet av dataanalys, vilket William har ca 6 mån av. Tillträde enl. överenskommelse, tillsvidare.",
+   "start": "Enl. överenskommelse",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Kvantitativ analytiker på enheten för analys och prognos; utveckla beräkningssystem och analysverktyg (med AI-stöd) och göra prognoser för statens budget.\n**Krav:** Akademisk examen i nationalekonomi, ekonometri, statistik eller annan kvantitativ inriktning; goda kunskaper i kvantitativa metoder; erfarenhet av dataanalys/statistik och programmering i R, Python eller Eviews; svenska i tal och skrift.\n**Meriterande:** Tidsserieekonometri, prognosmetodik, samhällsekonomisk analys, avancerad AI-användning.\n**Bra att veta:** Stockholm, delvis distans. Tillsvidare, heltid, 6 mån provanställning. Tillträde enl. överenskommelse. Sista ansökningsdag 2027-01-14."
   },
   {
    "id": "31716496",
@@ -160,6 +176,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Utredare hos utbildningsförvaltningen: statistik, nyckeltal, prognoser och uppföljning, plus tidsbegränsat tillsynsansvar för fristående förskolor.\n**Krav:** Akademisk examen (t.ex. statistik), erfarenhet av kvalificerat utrednings- och analysarbete och av att analysera och presentera statistik, mycket god svenska.\n**Meriterande:** Power BI/Qlik, prognosarbete, kommunal erfarenhet.\n**Bra att veta:** Handen (Haninge), heltid, tillsvidare, distans delvis möjligt, start ej angiven, sista ansökan 2026-12-22."
+  },
+  {
+   "id": "31840339",
+   "headline": "AI & Data Engineer | Early Career Program",
+   "employer": "Ericsson AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-25",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840339",
+   "published": "2026-12-11",
+   "score": 6,
+   "reason": "Early Career Program (18 mån) som AI & Data Engineer på Ericsson, riktat till nyexaminerade med MSc inom AI/ML/data science; mer ingenjörs-/AI-inriktat än statistik. Starttid anges inte (-1).",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** AI & Data Engineer i Ericssons Early Career Program (Innovate-spåret, tre rotationer inkl. internationell) i teamet Data & AI Acceleration inom Business Area Networks.\n**Krav:** MSc eller PhD inom AI, ML, datavetenskap, data science eller liknande; förståelse för AI/ML och mjukvaruutveckling; erfarenhet från akademiska projekt, forskning eller praktik; samarbetsförmåga.\n**Meriterande:** AI i produktutveckling, förståelse för system-/hårdvarubegränsningar.\n**Bra att veta:** Stockholm, heltid, 18 månaders program för nyexaminerade eller upp till 5 års erfarenhet. Start ej angiven. Sista ansökningsdag 2026-12-25."
   },
   {
    "id": "31782548",
@@ -562,6 +594,22 @@
    "summary": "**Rollen:** Utveckla och förvalta analysunderlag som alternativkostnadsanalyser, ekonomiska kalkyler och långtidsprognoser till prissättning och strategi; ansvar för fastighetsdatabas.\n**Krav:** Civilingenjörsutbildning mot energiteknik eller motsvarande i kombination med relevant arbetslivserfarenhet, erfarenhet av dataanalys och av energibranschen, god Excel-vana, svenska och engelska.\n**Bra att veta:** Stockholm (Hjorthagen), heltid, tillsvidare, start ej angiven, sista ansökningsdag 2027-01-06."
   },
   {
+   "id": "31840644",
+   "headline": "Analytiker inom beslutsstödsinformation i Stockholm",
+   "employer": "Försäkringskassan",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-06",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840644",
+   "published": "2026-12-11",
+   "score": 5,
+   "reason": "BI-/dataanalytiker hos Försäkringskassan i Stockholm, men kräver flerårig erfarenhet inom verksamhetsområdet; starttid enl. överenskommelse. Högst 5 pga erfarenhetskravet.",
+   "start": "Enl. överenskommelse",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Analytiker inom beslutsstödsinformation (BI och visual analytics): utveckla och förvalta BI-lösningar, rapporter, self service och dataprodukter.\n**Krav:** Högskoleexamen eller motsvarande; flerårig erfarenhet inom verksamhetsområdet; kunskap i analysmetoder och verktyg; erfarenhet av krav- och behovsanalys; svenska.\n**Meriterande:** SAS, SQL, visualisering, dataflöden, agilt arbete.\n**Bra att veta:** Stockholm, tillsvidare, heltid, provanställning kan bli aktuellt, distans möjligt, säkerhetsprövning. Tillträde enl. överenskommelse. Sista ansökningsdag 2027-01-06."
+  },
+  {
    "id": "31797132",
    "headline": "ANALYTIKER TILL TERRORISMSEKTIONEN VID MUST",
    "employer": "Försvarsmakten",
@@ -576,6 +624,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Underrättelseanalytiker vid Must Terrorismsektion: bearbetning, analys och bedömning av underrättelser om terrorhot, rapportering till beslutsfattare.\n**Krav:** Relevant akademisk examen (eller officersexamen), god förmåga att förklara komplexa skeenden, mycket god svenska och engelska.\n**Meriterande:** Erfarenhet av underrättelse/säkerhet, arbete i databaser och mönsteranalys, ytterligare språk.\n**Bra att veta:** Stockholm, på plats. Tillsvidare med 6 mån provanställning. Tillträde enl. överenskommelse. Sista ansökan 2027-01-11."
+  },
+  {
+   "id": "31841832",
+   "headline": "Swedish House of Finance is looking for a  Data Scientist / Developer",
+   "employer": "Handelshögskolan i Stockholm",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-17",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31841832",
+   "published": "2026-12-11",
+   "score": 5,
+   "reason": "Data Scientist/Developer vid Swedish House of Finance, Stockholm; kräver endast grundläggande programmering och ekonomi/finans, men rollen är mer dataförvaltning/utveckling än statistik. Starttid anges inte (-1).",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Förvalta kommersiella databaser och interna dataset, ge support till forskare/studenter och utveckla datacentrets infrastruktur, API:er och verktyg.\n**Krav:** Åtminstone grundläggande programmering (Python/Java), goda kunskaper i ekonomi och finans, grundförståelse för finansiell data, analytiskt tänkande.\n**Meriterande:** Databaser, mjukvaruutveckling, API:er, modern datainfrastruktur, AI.\n**Bra att veta:** Stockholm, heltid, tillsvidare med 6 mån provanställning. Start ej angiven. Sista ansökningsdag 2027-01-17."
   },
   {
    "id": "31686435",
@@ -1090,6 +1154,22 @@
    "summary": null
   },
   {
+   "id": "31843947",
+   "headline": "Data- och informationsspecialist",
+   "employer": "Svenska Kraftnät",
+   "city": "Sundbyberg",
+   "scope": "Heltid",
+   "deadline": "2027-01-19",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31843947",
+   "published": "2026-12-11",
+   "score": 4,
+   "reason": "Data- och informationsspecialist (datastyrning/metadata) på Svenska kraftnät; krav på flerårig erfarenhet av dataanalys i komplexa IT-landskap och informatik/datavetenskap-utbildning; mer informationsarkitektur än statistik. Start ej angiven (-1).",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
    "id": "31784256",
    "headline": "Junior Data Engineer",
    "employer": "Avanade Sweden AB",
@@ -1356,6 +1436,38 @@
    "published": "2026-12-03",
    "score": 4,
    "reason": "Operations Controller i Kungsängen med prognoser och uppföljning; kräver ekonomutbildning och minst 2 års sifferintensivt arbete (han har ca 6 månader), controllerroll utan tydlig statistik. Starttid ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31842708",
+   "headline": "Analytics Engineer Finance Metrics",
+   "employer": "Nordic Investin Group Aktiebolag",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-06-09",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31842708",
+   "published": "2026-12-11",
+   "score": 4,
+   "reason": "Analytics Engineer med fokus på finansmått; generisk annons på senior nivå via rekryteringsbolag, ingen starttid angiven (-1).",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31842772",
+   "headline": "Data Scientist Pricing Optimisation",
+   "employer": "Nordic Investin Group Aktiebolag",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-06-09",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31842772",
+   "published": "2026-12-11",
+   "score": 4,
+   "reason": "Data Scientist med prisoptimering (kausal/prediktiv analys), men generisk annons på senior nivå via rekryteringsbolag, inga tydliga krav, starttid saknas (-1).",
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "Tills vidare",
