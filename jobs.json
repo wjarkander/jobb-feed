@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:16:47",
+ "updated": "2026-12-12T06:14:53",
  "jobs": [
   {
    "id": "31552681",
@@ -114,22 +114,6 @@
    "summary": "**Rollen:** Aktuarie (Skandikon/Skandia) som gör bokslutsberäkningar och analyser för försäkringsbolag, kommuner och regioner samt bidrar till utveckling av system och modeller.\n**Krav:** Akademisk utbildning med matematisk/statistisk inriktning (eller civilingenjör med matematik), gärna arbetslivserfarenhet; aktuarieprogrammet räcker om du inte arbetat som aktuarie; obehindrad svenska.\n**Meriterande:** Livförsäkring, förmånsbestämd pension, SQL, Excel.\n**Bra att veta:** Stockholm; startdatum och sista ansökningsdag anges inte."
   },
   {
-   "id": "31769760",
-   "headline": "Nordic Digital Analyst - Carglass",
-   "employer": "Carglass Sweden AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-11",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31769760",
-   "published": "2026-11-24",
-   "score": 6,
-   "reason": "Digital analytiker (GA4, BigQuery, Looker Studio) i Stockholm; kräver erfarenhet av digital analys men inga årtal anges, kärnan är webbanalys snarare än statistisk modellering. Starttid anges inte (−1).",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Digital analytiker som analyserar kundbeteende, konverteringstrattar och digitala kundresor för Carglass i Norden, med rekommendationer till den nordiska digitala roadmapen.\n**Krav:** Erfarenhet av digital analys/CRO/e-handel, GA4 och BigQuery, praktisk GTM-erfarenhet, Looker Studio-dashboards, flytande engelska. Inga årtal anges.\n**Meriterande:** Contentsquare, experimentprogram, nordiskt språk.\n**Bra att veta:** Stockholm (hybrid, Gärdet), heltid, tillsvidare, start ej angiven. Sista ansökningsdag 2026-12-11."
-  },
-  {
    "id": "31726033",
    "headline": "Analytics Engineer",
    "employer": "Länsförsäkringar AB (publ)",
@@ -208,6 +192,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Analysera data kring butikstekniska initiativ (självbetjäningskassor, kundflöden) och ge rekommendationer till produktteam; driva analyser från behov till slutsats.\n**Krav:** Kandidat i statistik/teknik/ekonomi eller motsvarande arbetslivserfarenhet; solid erfarenhet av dataanalys; SQL samt Python eller R.\n**Meriterande:** Intresse för retail och kundbeteende.\n**Bra att veta:** Stockholm, heltid, tillsvidare. Start ej angiven. Sista ansökningsdag 2026-12-26. Seniortitel – erfarenhetsnivån kan vara hög."
+  },
+  {
+   "id": "31844681",
+   "headline": "Utredare/statistiker till Skolinspektionen i Stockholm",
+   "employer": "Statens Skolinspektion",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-06",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31844681",
+   "published": "2026-12-11",
+   "score": 6,
+   "reason": "Statistikroll (RStudio) för nyexaminerade/tidigt i karriären på Skolinspektionen, men kräver minst 1 års aktuell kvantitativ arbetslivserfarenhet (han har ca 6 mån); tillträde enligt överenskommelse.",
+   "start": "Enl. överenskommelse",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Utredare/statistiker på statistikenheten; sammanställa och kommunicera statistik i RStudio, enkäter och urval.\n**Krav:** Samhälls-/beteendevetenskaplig examen, 60 hp statistik/kvantitativ metod, minst 1 års aktuell kvantitativ arbetslivserfarenhet, RStudio och Excel.\n**Meriterande:** Större datamängder, skolstatistik, offentlig sektor.\n**Bra att veta:** Stockholm, heltid, tillsvidare, tillträde enligt överenskommelse. Sista ansökningsdag 2027-01-06."
   },
   {
    "id": "31576617",
@@ -783,22 +783,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31795415",
-   "headline": "Entry level: Developer",
-   "employer": "Ericsson AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-11",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31795415",
-   "published": "2026-11-30",
-   "score": 4,
-   "reason": "Entry level-utvecklare (Erlang) på Ericsson med intresse för data analytics/AI/ML som plus; passar nyutexaminerade men är en utvecklarroll. Start ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
    "summary": null
   },
   {
