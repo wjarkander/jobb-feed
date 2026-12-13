@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:15:09",
+ "updated": "2026-12-13T06:14:39",
  "jobs": [
   {
    "id": "31552681",
@@ -320,22 +320,6 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Analytiker i Cheffelos Growth Analytics-team: tracking (GTM, Segment), dashboards i Power BI/Looker Studio och AI-/prediktiva arbetsflöden i GCP/Azure.\n**Krav:** Analytisk bakgrund, erfarenhet av GTM/Segment, Mixpanel eller GA4, ETL och dashboards, SQL och Python, n8n eller liknande. Inga årskrav angivna.\n**Bra att veta:** Sundbyberg, hybrid, tillsvidare heltid. Start ej angiven. Sista ansökningsdag 2027-06-08."
-  },
-  {
-   "id": "31790300",
-   "headline": "AI/ML Developer",
-   "employer": "Ericsson AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-12",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31790300",
-   "published": "2026-11-29",
-   "score": 5,
-   "reason": "AI/ML-utvecklare på Ericsson, Stockholm; ML-kärna men utvecklarroll som kräver 'proven experience' av AI/ML-lösningar, vilket William bara delvis har. Starttid anges inte (-1).",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** AI/ML-utvecklare i ett team av testchefer för Network RAN; bygger proof-of-concepts som gör testhantering effektivare med AI.\n**Krav:** Högskoleutbildning inom datavetenskap/AI/data science eller motsvarande, ML-grunder, bevisad erfarenhet av AI/ML-lösningar, programmering i Python, C++ eller Java.\n**Meriterande:** AI/ML för mjukvarutest, kunskap om Ericssons RAN-produkter.\n**Bra att veta:** Stockholm, heltid, tillsvidare, start ej angiven, sista ansökningsdag 2026-12-12."
   },
   {
    "id": "31804296",
