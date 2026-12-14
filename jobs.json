@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:14:54",
+ "updated": "2026-12-14T06:14:50",
  "jobs": [
   {
    "id": "31552681",
@@ -112,22 +112,6 @@
    "extent": null,
    "duration": null,
    "summary": "**Rollen:** Aktuarie (Skandikon/Skandia) som gör bokslutsberäkningar och analyser för försäkringsbolag, kommuner och regioner samt bidrar till utveckling av system och modeller.\n**Krav:** Akademisk utbildning med matematisk/statistisk inriktning (eller civilingenjör med matematik), gärna arbetslivserfarenhet; aktuarieprogrammet räcker om du inte arbetat som aktuarie; obehindrad svenska.\n**Meriterande:** Livförsäkring, förmånsbestämd pension, SQL, Excel.\n**Bra att veta:** Stockholm; startdatum och sista ansökningsdag anges inte."
-  },
-  {
-   "id": "31726033",
-   "headline": "Analytics Engineer",
-   "employer": "Länsförsäkringar AB (publ)",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-13",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31726033",
-   "published": "2026-11-13",
-   "score": 6,
-   "reason": "Analytics Engineer (Power BI, SQL, Python, Databricks/Fabric) i Stockholm hos Länsförsäkringar. Ingen specifik erfarenhetsnivå angiven men kräver praktisk erfarenhet; mer BI/engineering än statistik. Starttid anges inte (−1).",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Analytics Engineer i Affärsenhet Sak; samla in, bearbeta och visualisera data i Databricks och Microsoft Fabric, bygga semantiska modeller och Power BI-rapporter.\n**Krav:** Stark datavisualisering (Power BI), datamodellering och analys, praktisk erfarenhet av SQL och Python, god kommunikation, svenska i tal och skrift. Erfarenhetsnivå anges inte.\n**Bra att veta:** Stockholm, heltid, tillsvidare. Start ej angiven. Löpande urval. Sista ansökningsdag 2026-12-13."
   },
   {
    "id": "31780997",
@@ -320,22 +304,6 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Analytiker i Cheffelos Growth Analytics-team: tracking (GTM, Segment), dashboards i Power BI/Looker Studio och AI-/prediktiva arbetsflöden i GCP/Azure.\n**Krav:** Analytisk bakgrund, erfarenhet av GTM/Segment, Mixpanel eller GA4, ETL och dashboards, SQL och Python, n8n eller liknande. Inga årskrav angivna.\n**Bra att veta:** Sundbyberg, hybrid, tillsvidare heltid. Start ej angiven. Sista ansökningsdag 2027-06-08."
-  },
-  {
-   "id": "31804296",
-   "headline": "Forecast Specialist Sr. Professional - Sweden & Finland",
-   "employer": "Arla Foods AB",
-   "city": "Solna",
-   "scope": "Heltid",
-   "deadline": "2026-12-13",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31804296",
-   "published": "2026-12-02",
-   "score": 5,
-   "reason": "Prognosroll med statistisk modellering men Sr. Professional som kräver tidigare erfarenhet av demand planning/forecasting; starttid anges inte och utbildningskrav saknas.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Forecast Specialist (Sr. Professional) som optimerar efterfrågeprognoser med statistisk modellering, BI och AI för Sverige och Finland.\n**Krav:** Erfarenhet av demand/supply chain planning eller forecasting, statistiska modeller och planeringssystem; starka analytiska och kommunikativa färdigheter.\n**Bra att veta:** Solna, heltid, tillsvidare, resor till Finland ca 2 dagar/mån. Start ej angiven. Sista ansökan 2026-12-13."
   },
   {
    "id": "31798904",
@@ -767,22 +735,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31742195",
-   "headline": "Compensation & Analytics Specialist till Stena Recycling, Göteborg",
-   "employer": "Jerrie AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-13",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31742195",
-   "published": "2026-11-17",
-   "score": 4,
-   "reason": "HR-/ersättningsanalys (Excel, BI, HR-data) men kräver flera års erfarenhet inom Compensation/HR Analytics; Stockholm/Enskede. Start ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
    "summary": null
   },
   {
