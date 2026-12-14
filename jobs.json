@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:14:50",
+ "updated": "2026-12-14T16:15:41",
  "jobs": [
   {
    "id": "31552681",
@@ -64,6 +64,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Associate Data Analyst & Steward: ansvar för definitioner, kvalitet och metadata för data products, SQL-analys, rapporter och dashboards.\n**Krav:** Universitetsexamen i finans, IT eller närliggande; SQL, Power BI (eller liknande), förståelse för datakvalitet. Ingen lång erfarenhet efterfrågas.\n**Meriterande:** Microsoft Purview eller annat katalogverktyg.\n**Bra att veta:** Electrolux, Stockholm, heltid. Start ej angiven. Sista ansökningsdag 2026-12-21."
+  },
+  {
+   "id": "31846990",
+   "headline": "Handläggare med inriktning mot data och analys till BUP Stockholm",
+   "employer": "REGION STOCKHOLM",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-30",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31846990",
+   "published": "2026-12-14",
+   "score": 7,
+   "reason": "Datahandläggare (statistik, datauttag, SQL/Excel, rapporter) på BUP Stockholm; tillsvidare heltid, tillträde enl. överenskommelse. Krav: utbildning inom data/analys och mycket goda SQL-kunskaper, ingen specificerad erfarenhet; R/PowerBI meriterande. Något enklare rapportroll än ren statistik.",
+   "start": "Enl. överenskommelse",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Handläggare inom data och analys på BUP Stockholm: tar fram återkommande statistik, datauttag och rapporter, kvalitetssäkrar data.\n**Krav:** Utbildning inom data och analys, mycket goda kunskaper i SQL och Excel, god datahantering.\n**Meriterande:** Erfarenhet av data/analys, PowerBI, QlikSense och/eller R, högskoleutbildning.\n**Bra att veta:** Stockholm, tillsvidare heltid (ev. 6 mån prov), tillträde enl. överenskommelse. Sista ansökningsdag 2026-12-30."
   },
   {
    "id": "31804511",
@@ -530,6 +546,22 @@
    "summary": "**Rollen:** Machine Learning Engineer hos konsultbolaget Valcon (via Kraftsam); träna och utvärdera ML-modeller i Python, bygga ML-pipelines, MLOps och generativ AI (RAG) i Azure.\n**Krav:** Minst 3 års erfarenhet av ML, Python/ML-bibliotek, produktionssättning, statistik och modellvalidering, CI/CD, molntjänster (gärna Azure), svenska och engelska.\n**Bra att veta:** Stockholm, heltid, 6 månaders provanställning, tillträde enligt överenskommelse. Sista ansökningsdag 2026-12-31."
   },
   {
+   "id": "31849738",
+   "headline": "Data steward till enheten Dataförsörjning i Stockholm",
+   "employer": "Försäkringskassan",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-04",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31849738",
+   "published": "2026-12-14",
+   "score": 5,
+   "reason": "Data steward (datakatalog, datakvalitet, governance) hos Försäkringskassan; högskoleexamen gärna statistik passar, men kräver arbetslivserfarenhet av regulatoriskt styrd verksamhet/metadata och är mer governance än analys. Tillträde enl. överenskommelse.",
+   "start": "Enl. överenskommelse",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Data steward på Försäkringskassans enhet Dataförsörjning: dataprodukter, datakatalog, datakvalitet och data governance.\n**Krav:** Högskoleexamen (gärna statistik/data/informatik), arbetslivserfarenhet av regulatoriskt styrd verksamhet (begrepp, metadata, datakvalitet), goda kunskaper i svenska.\n**Meriterande:** Tidigare roll som data steward, informationsmodellering, offentlig sektor.\n**Bra att veta:** Stockholm, tillsvidare heltid, tillträde enl. överenskommelse, säkerhetsprövning. Sista ansökningsdag 2027-01-04."
+  },
+  {
    "id": "31834596",
    "headline": "Analytiker inom fjärrvärme och fjärrkyla",
    "employer": "Stockholm Exergi AB",
@@ -991,6 +1023,22 @@
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31850401",
+   "headline": "Doktorand i bayesiansk modellering av PET-data",
+   "employer": "Uppsala Universitet",
+   "city": "Uppsala",
+   "scope": "Heltid",
+   "deadline": "2027-01-04",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31850401",
+   "published": "2026-12-14",
+   "score": 4,
+   "reason": "Doktorandtjänst i bayesiansk modellering (PET), passar metodmässigt men är en forskarutbildning, inte heltidsjobb, och kräver 3 års R-erfarenhet; start ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "6 månader eller längre",
    "summary": null
   },
   {
