@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:14:51",
+ "updated": "2026-12-15T16:15:53",
  "jobs": [
   {
    "id": "31552681",
@@ -208,6 +208,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Analysera data kring butikstekniska initiativ (självbetjäningskassor, kundflöden) och ge rekommendationer till produktteam; driva analyser från behov till slutsats.\n**Krav:** Kandidat i statistik/teknik/ekonomi eller motsvarande arbetslivserfarenhet; solid erfarenhet av dataanalys; SQL samt Python eller R.\n**Meriterande:** Intresse för retail och kundbeteende.\n**Bra att veta:** Stockholm, heltid, tillsvidare. Start ej angiven. Sista ansökningsdag 2026-12-26. Seniortitel – erfarenhetsnivån kan vara hög."
+  },
+  {
+   "id": "31853550",
+   "headline": "Dataanalytiker till spännande kunskapsmyndighet!",
+   "employer": "FORSKNINGSRÅDET F MILJÖ, AREELLA NÄRINGAR OCH SA",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-29",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31853550",
+   "published": "2026-12-15",
+   "score": 6,
+   "reason": "Dataanalytiker/BI (Power BI, SQL, Fabric) på Formas i Stockholm, heltid tillsvidare. Kräver examen i system-/datavetenskap eller likvärdigt samt erfarenhet av BI och ekonomidata; fokus rapportering mer än statistik. Starttid anges inte.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Dataanalytiker på Formas: utvecklar rapporter och visualiseringar i Power BI (Fabric) för forskningsfinansiering, ekonomiska rapporter samt budget/prognos i Aimplan; kvalitetssäkrar data och utbildar verksamheten.\n**Krav:** Akademisk examen inom system-/datavetenskap eller likvärdigt; erfarenhet av dataanalys/BI/visualisering, SQL, Fabric och masterdata; god svenska.\n**Meriterande:** Erfarenhet från forskningsfinansiär, datalager, AI för textklassificering.\n**Bra att veta:** Stockholm, heltid tillsvidare, start ej angiven, sista ansökan 2026-12-29."
   },
   {
    "id": "31844681",
@@ -1116,6 +1132,22 @@
    "published": "2026-12-04",
    "score": 4,
    "reason": "Datadriven nationalekonom på Statskontoret; kräver examen med tyngdpunkt i nationalekonomi och några års erfarenhet av nationalräkenskaper – William har statistik, inte nationalekonomi, och ca 6 mån erfarenhet. Tillträde ej angivet.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31852945",
+   "headline": "Data Analyst",
+   "employer": "Sitoo AB",
+   "city": "STOCKHOLM",
+   "scope": "Heltid",
+   "deadline": "2027-01-14",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31852945",
+   "published": "2026-12-15",
+   "score": 4,
+   "reason": "Data Analyst i Stockholm men kräver 3+ års erfarenhet som dataanalytiker (William har ca 6 mån), SQL/BI/A/B-test passar. Start ej angiven.",
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "Tills vidare",
