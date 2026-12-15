@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:15:41",
+ "updated": "2026-12-15T06:14:51",
  "jobs": [
   {
    "id": "31552681",
@@ -96,6 +96,22 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Analytiker i försäkringsbolagets analysavdelning: prissättning/underwriting, lönsamhetsanalys, modeller, prognoser och stora datamängder.\n**Krav:** Stark analytisk/matematisk förmåga, gärna civilingenjör eller tung matematik; SQL, R, Python eller liknande, Excel; svenska och engelska.\n**Meriterande:** Nordiska/europeiska språk, erfarenhet av data science eller försäkring.\n**Bra att veta:** Centrala Stockholm, heltid, tillsvidare. Start ej angiven. Sista ansökan 2027-01-01."
+  },
+  {
+   "id": "31851382",
+   "headline": "Dataanalytiker med fokus på utveckling och visualisering",
+   "employer": "Statens Energimyndighet",
+   "city": "Esilstuna",
+   "scope": "Heltid",
+   "deadline": "2027-01-10",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31851382",
+   "published": "2026-12-14",
+   "score": 7,
+   "reason": "Dataanalytiker med Power BI, prognoser och scenarier på Energimyndigheten i Eskilstuna; passar utbildning och erfarenhet (inga erfarenhetsår krävs). Tillträde enligt överenskommelse, så starttiden är osäker (-1); Eskilstuna är pendlingsbart med distansmöjlighet.",
+   "start": "Enl. överenskommelse",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Utveckla och automatisera Energimyndighetens datahantering och analys samt visualisera statistik, prognoser och scenarier i Power BI. Enheten tar fram kortsiktiga prognoser för energisystemet.\n**Krav:** Relevant akademisk utbildning (t.ex. tillämpad matematik, dataanalys), erfarenhet av datahantering och visualisering i Power BI eller liknande, svenska och engelska.\n**Meriterande:** Erfarenhet av prognoser/scenarier, stora datamängder, kunskap om energisystemet, R/SAS och statistiska metoder.\n**Bra att veta:** Eskilstuna (centralt), tillsvidare med 6 mån provanställning, tillträde enl. överenskommelse, distans möjligt, sista ansökan 10 jan 2027."
   },
   {
    "id": "31622304",
