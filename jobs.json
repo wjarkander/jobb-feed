@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:15:53",
+ "updated": "2026-12-16T06:15:08",
  "jobs": [
   {
    "id": "31552681",
@@ -352,22 +352,6 @@
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": "**Rollen:** Analytiker i Cheffelos Growth Analytics-team: tracking (GTM, Segment), dashboards i Power BI/Looker Studio och AI-/prediktiva arbetsflöden i GCP/Azure.\n**Krav:** Analytisk bakgrund, erfarenhet av GTM/Segment, Mixpanel eller GA4, ETL och dashboards, SQL och Python, n8n eller liknande. Inga årskrav angivna.\n**Bra att veta:** Sundbyberg, hybrid, tillsvidare heltid. Start ej angiven. Sista ansökningsdag 2027-06-08."
-  },
-  {
-   "id": "31798904",
-   "headline": "MA Demand Manager | Early Career Program",
-   "employer": "Ericsson AB",
-   "city": "Stockholm",
-   "scope": "Heltid",
-   "deadline": "2026-12-15",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31798904",
-   "published": "2026-12-01",
-   "score": 5,
-   "reason": "Ericssons Early Career Program (nyutexaminerade eller upp till 5 års erfarenhet) med prognoser och efterfrågedata, men kräver erfarenhet av demand/supply planning och är mer supply chain än statistik. Starttid ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": "**Rollen:** Demand Manager inom Ericssons 18-månaders Early Career Program: tar fram efterfrågeplaner, förbättrar prognoskvalitet och skapar samsyn mellan efterfrågan och leverans.\n**Krav:** Erfarenhet av demand/supply planning eller supply chain, starka analytiska färdigheter och vana vid prognoser och efterfrågedata, stakeholderhantering, engelska.\n**Meriterande:** Telecom, S&OP/IBP, SAP, avancerad Excel/Power BI, prognosnoggrannhet; examen inom supply chain, business eller teknik.\n**Bra att veta:** Stockholm, heltid, för nyutexaminerade eller upp till 5 års erfarenhet. Starttid ej angiven. Sista ansökningsdag 2026-12-15."
   },
   {
    "id": "31748399",
@@ -943,6 +927,22 @@
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31856864",
+   "headline": "Project Manager, Digital Transformation & Adoption | Early Career Program",
+   "employer": "Ericsson AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-29",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31856864",
+   "published": "2026-12-15",
+   "score": 4,
+   "reason": "Ericssons Early Career Program, men rollen är projektledning/adoption utan dataanalys; öppet för nyexaminerade; starttid ej angiven.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "6 månader eller längre",
    "summary": null
   },
   {
