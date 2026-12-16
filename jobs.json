@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:15:08",
+ "updated": "2026-12-16T16:06:28",
  "jobs": [
   {
    "id": "31552681",
@@ -754,6 +754,22 @@
    "summary": "**Rollen:** 10 månaders graduateprogram på PostNord i Stockholm med analytiskt arbete, datadrivna beslutsunderlag och två rotationer.\n**Krav:** Examen (civilingenjör, civilekonom, IT, datavetenskap m.fl. eller motsvarande), svenska och engelska, erfarenhet av förbättringsprojekt kring automatisering/AI.\n**Bra att veta:** Solna/Stockholm, heltid, programstart september 2027, urvalsprocess med tester och graduate-dag i mars, sista ansökan 2027-06-07 (rekrytering löpande)."
   },
   {
+   "id": "31861420",
+   "headline": "Kommersiell analytiker/Business Analyst till Actic",
+   "employer": "Bravura Sverige AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-06-14",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861420",
+   "published": "2026-12-16",
+   "score": 5,
+   "reason": "Kommersiell analytiker/BI med KPI:er, dashboards och churn-analys i Stockholm, men kräver 'minst några års' analyserfarenhet vilket tar betyget till taket 5. Starttid anges inte (deadline juni 2027).",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": "**Rollen:** Kommersiell analytiker/Business Analyst hos Actic (gymkedja). Analyserar data från verksamhetssystem, bygger rapporter, dashboards och KPI:er och analyserar t.ex. leadkonvertering, medlemsuppsägningar (churn) och effekter av prisändringar.\n**Krav:** Minst några års erfarenhet av kvalificerat analysarbete i affärsnära roll, mycket god dataanalys från flera system, Excel och BI-/visualiseringsverktyg, kommersiell förståelse.\n**Meriterande:** SQL, KNIME eller liknande, Exerp.\n**Bra att veta:** Stockholm, heltid, tillsvidare. Start ej angiven. Direktrekrytering via Bravura. Sista ansökningsdag 2027-06-14."
+  },
+  {
    "id": "lever:spotify:a4651332-6400-40e8-8c22-5491e7a34161",
    "headline": "Analyst, Royalty Operations",
    "employer": "Spotify",
@@ -1167,6 +1183,38 @@
    "start": "Ej angiven",
    "extent": "100%",
    "duration": "6 månader eller längre",
+   "summary": null
+  },
+  {
+   "id": "31861611",
+   "headline": "HR-specialist/HR-controller till Rättsmedicinalverket i Stockholm",
+   "employer": "Rättsmedicinalverket",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-15",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861611",
+   "published": "2026-12-16",
+   "score": 4,
+   "reason": "HR-specialist/HR-controller med personalstatistik och analyser i Stockholm, men kräver brett HR-arbete i statlig verksamhet och är ingen renodlad dataroll. Starttid anges inte.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31861637",
+   "headline": "Konsult inom Data Governance och Data Management | Stockholm",
+   "employer": "Ernst & Young Aktiebolag",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2027-01-15",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861637",
+   "published": "2026-12-16",
+   "score": 4,
+   "reason": "Datastyrning/data management-konsult (EY, Stockholm) för banksektorn; kräver 2-7 års erfarenhet och är inte statistisk modellering.",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
    "summary": null
   },
   {
