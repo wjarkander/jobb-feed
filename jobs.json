@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:06:28",
+ "updated": "2026-12-17T06:05:52",
  "jobs": [
   {
    "id": "31552681",
@@ -799,22 +799,6 @@
    "start": "Ej angiven",
    "extent": null,
    "duration": null,
-   "summary": null
-  },
-  {
-   "id": "31675452",
-   "headline": "Entry level: Verification Developer",
-   "employer": "Ericsson AB",
-   "city": "Kista",
-   "scope": "Heltid",
-   "deadline": "2026-12-16",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31675452",
-   "published": "2026-11-02",
-   "score": 4,
-   "reason": "Entry level verification developer för nyexaminerade (data science godkänd examen), men testning/verifiering av radioprodukter snarare än statistik. Starttid ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
    "summary": null
   },
   {
