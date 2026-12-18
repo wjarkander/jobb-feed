@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:15:55",
+ "updated": "2026-12-18T06:05:56",
  "jobs": [
   {
    "id": "31552681",
@@ -818,22 +818,6 @@
    "summary": null
   },
   {
-   "id": "31741574",
-   "headline": "Project Controls Performance and Reporting Lead",
-   "employer": "Stegra AB",
-   "city": "STOCKHOLM",
-   "scope": "Heltid",
-   "deadline": "2026-12-17",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31741574",
-   "published": "2026-11-17",
-   "score": 4,
-   "reason": "Project controls/rapportering (analys, Power BI) i Stockholm, men kräver erfarenhet inom project controls av komplexa projekt och annan inriktning än statistik. Start ej angiven.",
-   "start": "Ej angiven",
-   "extent": "100%",
-   "duration": "Tills vidare",
-   "summary": null
-  },
-  {
    "id": "31817966",
    "headline": "Software Technical Driver | Early Career Program",
    "employer": "Ericsson AB",
@@ -1058,6 +1042,22 @@
    "summary": null
   },
   {
+   "id": "31868336",
+   "headline": "Junior Strategy and Operations Manager | Early Career Program",
+   "employer": "Ericsson AB",
+   "city": "Stockholm",
+   "scope": "Heltid",
+   "deadline": "2026-12-31",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31868336",
+   "published": "2026-12-17",
+   "score": 4,
+   "reason": "Early Career Program i Stockholm för nyexaminerade; strategi/operations med viss analys men generellt affärsprogram (max 5), krav business/ekonomi/teknik-examen. Starttid ej angiven (-1).",
+   "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
    "id": "31807585",
    "headline": "Junior ESG controller at Postnord, Stockholm",
    "employer": "TNG Group AB",
@@ -1245,6 +1245,22 @@
    "score": 4,
    "reason": "Datastyrning/data management-konsult (EY, Stockholm) för banksektorn; kräver 2-7 års erfarenhet och är inte statistisk modellering.",
    "start": "Ej angiven",
+   "extent": "100%",
+   "duration": "Tills vidare",
+   "summary": null
+  },
+  {
+   "id": "31868563",
+   "headline": "Utredare med inriktning mot utvärdering till Livsmedelsverket",
+   "employer": "Livsmedelsverket",
+   "city": "Uppsala",
+   "scope": "Heltid",
+   "deadline": "2027-01-15",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31868563",
+   "published": "2026-12-18",
+   "score": 4,
+   "reason": "Utredare/utvärderare i Uppsala med kvantitativa och statistiska inslag, men kräver arbetslivserfarenhet av självständiga utredningar och tillträde är 'omgående' (före maj 2027).",
+   "start": "Omgående, enl. överenskommelse",
    "extent": "100%",
    "duration": "Tills vidare",
    "summary": null
